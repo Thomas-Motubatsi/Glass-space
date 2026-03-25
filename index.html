@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glass Space Auth</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="auth-shell">
+    <section class="hero-copy">
+      <p class="eyebrow">Glass Space</p>
+      <h1>Step into a calmer account experience.</h1>
+      <p class="hero-text">
+        A soft glass interface layered over the forest backdrop for quick sign in
+        and easy account creation.
+      </p>
+    </section>
+
+    <section class="glass-card">
+      <div class="toggle" role="tablist" aria-label="Authentication forms">
+        <button class="toggle-btn is-active" id="sign-in-tab" type="button" data-target="sign-in" role="tab" aria-selected="true">
+          Sign In
+        </button>
+        <button class="toggle-btn" id="sign-up-tab" type="button" data-target="sign-up" role="tab" aria-selected="false">
+          Sign Up
+        </button>
+      </div>
+
+      <div class="form-stage">
+        <form class="auth-form is-active" id="sign-in" novalidate>
+          <div class="form-heading">
+            <h2>Welcome back</h2>
+            <p>Use your details to continue your journey.</p>
+          </div>
+
+          <label class="field">
+            <span>Email</span>
+            <input type="email" placeholder="you@example.com">
+          </label>
+
+          <label class="field">
+            <span>Password</span>
+            <input type="password" placeholder="Enter your password">
+          </label>
+
+          <div class="row">
+            <label class="checkbox">
+              <input type="checkbox">
+              <span>Remember me</span>
+            </label>
+            <a href="#" class="text-link">Forgot password?</a>
+          </div>
+
+          <button class="primary-btn" type="submit">Sign In</button>
+        </form>
+
+        <form class="auth-form" id="sign-up" novalidate>
+          <div class="form-heading">
+            <h2>Create account</h2>
+            <p>Set up your profile in just a few steps.</p>
+          </div>
+
+          <label class="field">
+            <span>Full name</span>
+            <input type="text" placeholder="Your name">
+          </label>
+
+          <label class="field">
+            <span>Email</span>
+            <input type="email" placeholder="you@example.com">
+          </label>
+
+          <label class="field">
+            <span>Password</span>
+            <input type="password" placeholder="Create a password">
+          </label>
+
+          <label class="checkbox">
+            <input type="checkbox">
+            <span>I agree to the terms and privacy policy</span>
+          </label>
+
+          <button class="primary-btn" type="submit">Sign Up</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
